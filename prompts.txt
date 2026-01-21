@@ -1,0 +1,68 @@
+PROMPT 1 — Analyse initiale des logs (détection d’incident)
+🎯 Objectif : identifier s’il y a un incident ou un comportement anormal
+
+
+Analyse les logs de de l'application wordpress wonteneurisé
+Identifie s’il y a des erreurs, des comportements anormaux ou des signes possibles d’incident
+(par exemple une attaque, une surcharge, des erreurs répétées ou des accès suspects).
+Explique clairement ce que tu observes et pourquoi cela peut indiquer un incident.
+
+PROMPT 2 — Qualification de l’incident (approche SRE)
+
+🎯 Objectif : structurer l’analyse comme un SRE
+
+À partir de l’analyse des logs, peux-tu qualifier l’incident ?
+Indique :
+- le type d’incident probable,
+- les composants impactés,
+- la période concernée dans les logs,
+- et les hypothèses les plus plausibles sur la cause de l’incident.
+Adopte une démarche proche de celle d’un SRE en réponse à incident.
+
+PROMPT 3 — Script d’analyse reproductible
+
+🎯 Objectif : rendre l’analyse rejouable et opérationnelle
+
+Propose un script simple permettant d’analyser ces logs de manière reproductible.
+Le script doit permettre de retrouver rapidement les éléments clés liés à l’incident.
+Explique clairement :
+- à quoi sert le script,
+- comment l’exécuter,
+- et quels résultats on doit attendre.
+
+PROMPT 4 — Documentation de l’incident
+
+🎯 Objectif : documenter pour le futur (post-incident)
+
+Rédige une documentation claire de l’incident basée sur l’analyse des logs.
+La documentation doit inclure :
+- un résumé de l’incident,
+- les symptômes observés,
+- la cause probable,
+- l’impact,
+- et les éléments de preuve issus des logs.
+Cette documentation doit être compréhensible par une équipe technique.
+
+
+PROMPT 5 — Recommandations et actions préventives
+
+🎯 Objectif : éviter la récidive (logique SRE)
+
+Sur la base de cet incident, propose des actions concrètes pour éviter qu’il ne se reproduise.
+Inclue :
+- des actions techniques,
+- des améliorations possibles sur les logs ou la surveillance,
+- et des recommandations de bonnes pratiques inspirées du SRE.
+
+PROMPT 6 — Rapport final d’incident (livrable)
+
+🎯 Objectif : produire un livrable clair et exploitable
+
+Génère un rapport d’incident structuré et synthétique à partir de tout ce qui précède.
+Le rapport doit inclure :
+- le contexte,
+- l’analyse,
+- les conclusions,
+- et les actions recommandées.
+Présente-le comme un rapport post-incident utilisable en situation réelle.
+
